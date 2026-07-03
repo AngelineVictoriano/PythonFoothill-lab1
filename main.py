@@ -1,5 +1,5 @@
 print("Hello World !")
-print("My Name is Mary Angeline Victoriano")
+print("My Name is Angeline Victoriano")
 print("Student ID: 20528831")
 print("Email Address: anggesv@yahoo.com")
 policies = """
